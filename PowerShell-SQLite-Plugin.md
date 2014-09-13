@@ -11,3 +11,9 @@ Search with PowerShell in a SQLite Database
 
 Export a SQLite Database to a text file.
 ![](http://i.imgur.com/bc0XC4K.png)
+
+Select multiple tables and output it human readable
+![](http://i.imgur.com/32Rp37O.png)
+
+Select multiple tables and output it raw
+![](http://i.imgur.com/LJcAzcg.png)
