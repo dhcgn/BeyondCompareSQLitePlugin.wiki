@@ -1,5 +1,3 @@
-# Install
-
 You see this page, because you installed the SQLite Plugin and now you need to setup Beyond Compare.
 
 ## Install with powershell
