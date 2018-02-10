@@ -5,7 +5,7 @@ You see this page, because you installed the SQLite Plugin and now you need to s
 This will download the executable to `%APPDATA%\Scooter Software\SQLite Plugin`.
 
 ```powershell
-. { iwr -useb 'https://raw.githubusercontent.com/dhcgn/BeyondCompareSQLitePlugin/master/install.ps1' } | iex;
+iwr -useb 'https://raw.githubusercontent.com/dhcgn/BeyondCompareSQLitePlugin/master/install.ps1' | iex;
 ```
 
 ## Configure Beyond Compare
